@@ -1,0 +1,14 @@
+{
+  "name": "figma-image-compressor",
+  "version": "1.0.0",
+  "description": "Compresses images in Figma.",
+  "scripts": {
+    "build": "esbuild code.ts --bundle --outfile=code.js --target=es6",
+    "watch": "esbuild code.ts --bundle --outfile=code.js --target=es6 --watch"
+  },
+  "devDependencies": {
+    "@figma/plugin-typings": "*",
+    "esbuild": "^0.14.0",
+    "typescript": "*"
+  }
+}

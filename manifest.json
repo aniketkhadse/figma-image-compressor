@@ -1,0 +1,19 @@
+{
+  "name": "Image Compressor Pro",
+  "id": "1571820470916700892",
+  "api": "1.0.0",
+  "main": "code.js",
+  "documentAccess": "dynamic-page",
+  "capabilities": [],
+  "enableProposedApi": false,
+  "editorType": [
+    "figma"
+  ],
+  "ui": "ui.html",
+  "networkAccess": {
+    "allowedDomains": [
+      "https://cdn.tailwindcss.com",
+      "https://cdnjs.cloudflare.com"
+    ]
+  }
+}

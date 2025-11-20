@@ -1,0 +1,45 @@
+# Node modules
+node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Environment files
+.env
+.env.local
+.env.development
+.env.production
+
+# Build output
+dist/
+build/
+out/
+
+# Figma plugin build output (if any)
+*.figplug
+*.figplugin
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+.DS_Store
+
+# VSCode settings
+.vscode/
+.history/
+
+# TypeScript output
+*.tsbuildinfo
+
+# Lock files (optional)
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# OS files
+Thumbs.db
